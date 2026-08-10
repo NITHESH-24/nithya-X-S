@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Stationery product placeholder</title>
+  <desc id="desc">Illustration of a notebook, pen and paper</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#background)"/>
+  <rect x="185" y="65" width="245" height="275" rx="16" fill="#fff" opacity=".96"/>
+  <path d="M230 120h155M230 160h155M230 200h155M230 240h105" stroke="#c4b5fd" stroke-width="12" stroke-linecap="round"/>
+  <path d="M135 90v245" stroke="#fbbf24" stroke-width="24" stroke-linecap="round"/>
+  <path d="M130 80l44 18-34 30z" fill="#fef3c7"/>
+  <circle cx="185" cy="115" r="10" fill="#a78bfa"/><circle cx="185" cy="165" r="10" fill="#a78bfa"/><circle cx="185" cy="215" r="10" fill="#a78bfa"/>
+</svg>
